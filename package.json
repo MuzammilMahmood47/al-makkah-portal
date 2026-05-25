@@ -1,0 +1,13 @@
+{
+  "name": "al-makkah-backend",
+  "version": "1.0.0",
+  "description": "Backend server and admin dashboard for Al-Makkah Photo State & Composing Center",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}

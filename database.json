@@ -1,0 +1,48 @@
+{
+  "AK-9081": {
+    "id": "AK-9081",
+    "name": "Zafar Iqbal",
+    "type": "Domicile Creation",
+    "title": "Punjab Domicile Application (Ahmed Ali)",
+    "details": "Tehsil Yazman, District Bahawalpur. Commissioner challan paid.",
+    "price": 878787,
+    "status": "ready",
+    "date": "2026-05-25",
+    "files": []
+  },
+  "AK-4721": {
+    "id": "AK-4721",
+    "name": "Client Walk-in",
+    "type": "ID/CNIC Formatting",
+    "title": "CNIC Photo Formatted (Standard 2x2)",
+    "details": "Background changed to NADRA standard blue. Auto-contrasted.",
+    "price": 150,
+    "status": "progress",
+    "date": "2026-05-25",
+    "files": [
+      "/uploads/sample-cnic-photo.jpg"
+    ]
+  },
+  "AK-3829": {
+    "id": "AK-3829",
+    "name": "Chaudhary Bilal",
+    "type": "Mobile Repairing",
+    "title": "Infinix Smart Screen Replacement",
+    "details": "Awaiting original screen display panel stock from Bahawalpur city.",
+    "price": 3500,
+    "status": "waiting",
+    "date": "2026-05-24",
+    "files": []
+  },
+  "AK-1022": {
+    "id": "AK-1022",
+    "name": "Saeed Anwar",
+    "type": "Online Forms",
+    "title": "NADRA Birth Certificate (Form-B) Processing",
+    "details": "Hospital birth record compiled, submitted to local Union Council office.",
+    "price": 400,
+    "status": "ready",
+    "date": "2026-05-25",
+    "files": []
+  }
+}
